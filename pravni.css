@@ -1,0 +1,243 @@
+
+.legal-page {
+    min-height: 65vh;
+    padding: 80px 25px 110px;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--cream);
+}
+
+.legal-page::before {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    top: -250px;
+    right: -300px;
+    border: 1px solid rgba(128, 101, 67, 0.22);
+    background-color: rgba(230, 210, 167, 0.2);
+    transform: rotate(12deg);
+    pointer-events: none;
+}
+
+.legal-container {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.legal-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.legal-label {
+    color: var(--red);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.legal-header h1 {
+    font-family: "IM Fell English SC", serif;
+    color: var(--brown);
+    font-size: clamp(40px, 7vw, 64px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.legal-intro {
+    max-width: 680px;
+    margin: 0 auto;
+    color: var(--brown-light);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.legal-updated {
+    display: inline-block;
+    margin-top: 20px;
+    color: #806543;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.legal-content {
+    background-color: rgba(230, 210, 167, 0.45);
+    border: 1px solid rgba(128, 101, 67, 0.45);
+    padding: 45px 55px;
+    position: relative;
+}
+
+.legal-content::before {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    border: 1px solid rgba(128, 101, 67, 0.15);
+    pointer-events: none;
+}
+
+.legal-content section {
+    position: relative;
+    z-index: 1;
+    margin-bottom: 35px;
+}
+
+.legal-content section:last-child {
+    margin-bottom: 0;
+}
+
+.legal-content h2 {
+    font-family: "IM Fell English SC", serif;
+    color: var(--brown);
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 1.25;
+    margin-bottom: 13px;
+}
+
+.legal-content h3 {
+    color: var(--brown);
+    font-size: 15px;
+    font-weight: 600;
+    margin: 20px 0 8px;
+}
+
+.legal-content p {
+    color: var(--brown-light);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+.legal-content ul {
+    padding-left: 22px;
+    margin: 12px 0 15px;
+}
+
+.legal-content li {
+    color: var(--brown-light);
+    font-size: 14px;
+    line-height: 1.8;
+    padding-left: 5px;
+    margin-bottom: 5px;
+}
+
+.legal-content a {
+    color: var(--red-dark);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.legal-content a:hover {
+    color: var(--green);
+}
+
+.legal-divider {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(128, 101, 67, 0.3);
+    margin: 30px 0;
+}
+
+.legal-contact {
+    padding: 22px;
+    margin-top: 20px;
+    background-color: rgba(239, 225, 195, 0.7);
+    border-left: 3px solid var(--red);
+}
+
+.legal-contact p {
+    margin-bottom: 5px;
+}
+
+.legal-back {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.legal-back a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    border: 1px solid var(--line);
+    color: var(--brown);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: 0.25s ease;
+}
+
+.legal-back a:hover {
+    background-color: var(--green);
+    border-color: var(--green);
+    color: var(--cream);
+}
+
+@media (max-width: 600px) {
+    .legal-page {
+        padding: 60px 17px 75px;
+    }
+
+    .legal-header {
+        margin-bottom: 35px;
+    }
+
+    .legal-intro {
+        font-size: 14px;
+    }
+
+    .legal-content {
+        padding: 30px 23px;
+    }
+
+    .legal-content h2 {
+        font-size: 24px;
+    }
+
+    .legal-content p,
+    .legal-content li {
+        font-size: 13px;
+    }
+}
+
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--brown);
+    color: var(--cream);
+    border-radius: 50%;
+    text-decoration: none;
+
+    transition: 0.25s ease;
+}
+
+.social-links a svg {
+    width: 18px;
+    height: 18px;
+}
+
+.social-links a:hover {
+    background-color: var(--red);
+    transform: translateY(-3px);
+}

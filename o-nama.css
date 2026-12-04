@@ -860,17 +860,6 @@
     color: var(--brown);
 }
 
-.footer {
-    text-align: center;
-
-    padding: 25px;
-
-    background-color: var(--brown);
-
-    color: var(--paper);
-
-    font-size: 12px;
-}
 
 @media (max-width: 850px) {
 
