@@ -336,7 +336,6 @@ document.addEventListener("DOMContentLoaded", function () {
                             </div>
 
                             <div class="customization-modal-note">
-                                <span>✳</span>
 
                                 Svaki detalj nam pomaže izraditi proizvod
                                 baš prema vašim željama.
