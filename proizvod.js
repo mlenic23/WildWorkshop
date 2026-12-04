@@ -298,7 +298,7 @@ document.addEventListener("DOMContentLoaded", function () {
                                 <h3>${product.naziv}</h3>
 
                                 <p>
-                                    ${cijena === "Na upit" ? "Cijena na upit" : cijena}
+                                    ${cijena}
                                 </p>
                             </div>
 
