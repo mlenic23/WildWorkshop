@@ -40,15 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             document.title = product.naziv + " | Divlja Radiona";
 
-            const cijena =
-                product.cijena != null &&
-                product.cijena !== "" &&
-                product.cijena !== "None"
-                    ? Number(product.cijena).toLocaleString("hr-HR", {
-                        minimumFractionDigits: 2,
-                        maximumFractionDigits: 2
-                    }) + " €"
-                    : "Na upit";
+            const cijena = "Na upit";
 
             const sveFotografije = [
                 product.slika,
